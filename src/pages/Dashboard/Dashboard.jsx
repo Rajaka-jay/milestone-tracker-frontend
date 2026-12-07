@@ -78,7 +78,7 @@ export default function DashboardPage() {
     <div className="page">
       <PageHeader
         title={`Welcome back, ${firstName}`}
-        subtitle="Here is where your projects stand today."
+        subtitle="Here is where your projects stand ."
         actions={<button type="button" className="btn btn--primary" onClick={() => setCreating(true)}><Plus size={17} /> New project</button>}
       />
 

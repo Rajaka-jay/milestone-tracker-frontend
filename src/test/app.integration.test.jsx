@@ -59,7 +59,7 @@ describe('student journey', () => {
     renderApp();
     await signIn(user, 'amina@student.edu');
 
-    expect(await screen.findByRole('heading', { name: /welcome back, amina/i })).toBeInTheDocument();
+    expect(await screen.findByRole('heading', { name: /welcome back to Milestone Tracker, amina/i })).toBeInTheDocument();
     expect(screen.getAllByText('Upcoming deadlines').length).toBeGreaterThan(0);
 
     await user.click(screen.getByRole('link', { name: 'My Projects' }));
